@@ -1,0 +1,43 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="MQ SDK"
+config/description="Marble Quest Map Making SDK"
+run/main_scene="res://node_3d.tscn"
+config/quit_on_go_back=false
+config/features=PackedStringArray("4.3", "Forward Plus")
+
+[autoload]
+
+Node3d="*res://node_3d.gd"
+
+[debug]
+
+gdscript/warnings/untyped_declaration=1
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/SurfsUpSDK/plugin.cfg", "res://addons/csg_converter/plugin.cfg")
+
+[file_customization]
+
+folder_colors={
+"res://Levels/": "orange",
+"res://Scenes/": "yellow",
+"res://Scripts/": "green",
+"res://Shaders/": "blue",
+"res://docs/": "gray"
+}
+
+[surfs_up]
+
+maps_directory="C:/Users/David/Documents/MarbleGame/DeveloperWorkshop01/FORK/MarbleDemo/LevelEditor/Levels"

@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://2jrqnlpbyfpx"
+path="res://.godot/imported/floorsqstar.obj-7e6269096c390f0c2e22be5ad6b8df4e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/floorsqstar.obj-7e6269096c390f0c2e22be5ad6b8df4e.mesh"]
+
+source_file="res://OBJ/floorsqstar.obj"
+dest_files=["res://.godot/imported/floorsqstar.obj-7e6269096c390f0c2e22be5ad6b8df4e.mesh", "res://.godot/imported/floorsqstar.obj-7e6269096c390f0c2e22be5ad6b8df4e.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

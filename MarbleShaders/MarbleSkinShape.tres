@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dwwujunik416g"]
+
+[ext_resource type="Texture2D" uid="uid://0t52sjcbssvw" path="res://Backups/Ball 005.jpg" id="1_jyg25"]
+
+[resource]
+resource_name = "Material.001"
+cull_mode = 2
+shading_mode = 2
+albedo_color = Color(1, 1, 1, 0)
+albedo_texture = ExtResource("1_jyg25")
+metallic_specular = 1.0
+roughness = 0.0
+heightmap_scale = -16.0
+subsurf_scatter_skin_mode = true
+refraction_scale = 1.0
+detail_blend_mode = 3
+detail_uv_layer = 1
+uv1_triplanar_sharpness = 0.565975
+grow_amount = 1.267
+distance_fade_max_distance = 5.0

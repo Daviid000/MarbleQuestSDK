@@ -1,0 +1,56 @@
+[gd_scene load_steps=6 format=3 uid="uid://dusdditd255f5"]
+
+[sub_resource type="Curve3D" id="Curve3D_vemjd"]
+_data = {
+"points": PackedVector3Array(-3.01511, -0.148219, 0.271774, 0, 0, -0.297, 58.3393, 6.75346, 56.5974, 0, 0, 0, -7.87727, -0.640635, -13.3116, 23.1543, 2.38968, -49.9622),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="BoxShape3D" id="2"]
+size = Vector3(300, 2, 444.03)
+
+[sub_resource type="BoxMesh" id="BoxMesh_d18x6"]
+size = Vector3(10, 1, 15)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sdknp"]
+albedo_color = Color(0.0705882, 0.0705882, 0.0705882, 1)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_e7wrn"]
+data = PackedVector3Array(-5, 0.5, 7.5, 5, 0.5, 7.5, -5, -0.5, 7.5, 5, 0.5, 7.5, 5, -0.5, 7.5, -5, -0.5, 7.5, 5, 0.5, -7.5, -5, 0.5, -7.5, 5, -0.5, -7.5, -5, 0.5, -7.5, -5, -0.5, -7.5, 5, -0.5, -7.5, 5, 0.5, 7.5, 5, 0.5, -7.5, 5, -0.5, 7.5, 5, 0.5, -7.5, 5, -0.5, -7.5, 5, -0.5, 7.5, -5, 0.5, -7.5, -5, 0.5, 7.5, -5, -0.5, -7.5, -5, 0.5, 7.5, -5, -0.5, 7.5, -5, -0.5, -7.5, 5, 0.5, 7.5, -5, 0.5, 7.5, 5, 0.5, -7.5, -5, 0.5, 7.5, -5, 0.5, -7.5, 5, 0.5, -7.5, -5, -0.5, 7.5, 5, -0.5, 7.5, -5, -0.5, -7.5, 5, -0.5, 7.5, 5, -0.5, -7.5, -5, -0.5, -7.5)
+
+[node name="Level01" type="Node3D"]
+
+[node name="CameraCutscene" type="Path3D" parent="."]
+process_mode = 3
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.9207, -1.47037, -20.9608)
+curve = SubResource("Curve3D_vemjd")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="CameraCutscene"]
+process_mode = 3
+transform = Transform3D(0.999993, 0, 0, 0, 0.999994, 0, 0, 0, 0.999994, 58.3393, 6.75346, 56.5974)
+tilt_enabled = false
+
+[node name="Camera3D" type="Camera3D" parent="CameraCutscene/PathFollow3D"]
+
+[node name="DeathZone" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -14.5122, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DeathZone"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -72.0151)
+shape = SubResource("2")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 6, -0.522272, -3.48083, -29.3092)
+mesh = SubResource("BoxMesh_d18x6")
+surface_material_override/0 = SubResource("StandardMaterial3D_sdknp")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_e7wrn")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 23.5732, 0)
+
+[connection signal="body_entered" from="DeathZone" to="DeathZone" method="_on_DeathZone_body_entered"]

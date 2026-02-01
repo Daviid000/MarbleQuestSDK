@@ -1,0 +1,39 @@
+[remap]
+
+importer="font_data_dynamic"
+type="FontFile"
+uid="uid://dum1sd0m1rlug"
+path="res://.godot/imported/Monocraft.ttf-eecade3f204f46e4abd8faae57b09245.fontdata"
+
+[deps]
+
+source_file="res://Fonts/Monocraft.ttf"
+dest_files=["res://.godot/imported/Monocraft.ttf-eecade3f204f46e4abd8faae57b09245.fontdata"]
+
+[params]
+
+Rendering=null
+antialiasing=1
+generate_mipmaps=true
+disable_embedded_bitmaps=false
+multichannel_signed_distance_field=false
+msdf_pixel_range=8
+msdf_size=48
+allow_system_fallback=true
+force_autohinter=true
+hinting=2
+subpixel_positioning=0
+oversampling=0.0
+Fallbacks=null
+fallbacks=[]
+Compress=null
+compress=true
+preload=[{
+"chars": [],
+"glyphs": [],
+"name": "New Configuration",
+"size": Vector2i(16, 0)
+}]
+language_support={}
+script_support={}
+opentype_features={}

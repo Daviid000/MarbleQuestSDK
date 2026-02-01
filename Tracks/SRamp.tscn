@@ -1,0 +1,26 @@
+[gd_scene load_steps=2 format=3 uid="uid://ersgalicaity"]
+
+[sub_resource type="Curve3D" id="Curve3D_i7ftb"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 20, -20, 0, 0, 0, 0, 0, 15, 0, 20, -19, 0, 12, 0, 0, 0, 0, 0, 1, -8.74228e-08, 0, 0, 0, 0, -20, 0, 0, 0, 0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -12, 0, 0, -1, 0, 0, 0, -15, 0, 0, 0, 0, -20, 19, 0, 0, 0, 0, 0, 0, 0, -20, 20),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 8
+
+[node name="Floor" type="Path3D"]
+curve = SubResource("Curve3D_i7ftb")
+
+[node name="CSGPolygon3D2" type="CSGPolygon3D" parent="."]
+use_collision = true
+polygon = PackedVector2Array(-5, 0.375, 5, 0.375, 5, -0.375, -5, -0.375)
+mode = 2
+path_node = NodePath("..")
+path_interval_type = 0
+path_interval = 1.0
+path_simplify_angle = 0.0
+path_rotation = 2
+path_local = true
+path_continuous_u = false
+path_u_distance = 1.0
+path_joined = false
+smooth_faces = true

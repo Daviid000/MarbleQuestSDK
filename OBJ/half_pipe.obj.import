@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cqiqysick1ef0"
+path="res://.godot/imported/half_pipe.obj-484b4c6a4cd085a14b6d75fd98a428bc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/half_pipe.obj-484b4c6a4cd085a14b6d75fd98a428bc.mesh"]
+
+source_file="res://OBJ/half_pipe.obj"
+dest_files=["res://.godot/imported/half_pipe.obj-484b4c6a4cd085a14b6d75fd98a428bc.mesh", "res://.godot/imported/half_pipe.obj-484b4c6a4cd085a14b6d75fd98a428bc.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

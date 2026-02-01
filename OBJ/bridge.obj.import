@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bew8y05s406wu"
+path="res://.godot/imported/bridge.obj-4912d432691debeb206253274ef6caad.mesh"
+
+[deps]
+
+files=["res://.godot/imported/bridge.obj-4912d432691debeb206253274ef6caad.mesh"]
+
+source_file="res://OBJ/bridge.obj"
+dest_files=["res://.godot/imported/bridge.obj-4912d432691debeb206253274ef6caad.mesh", "res://.godot/imported/bridge.obj-4912d432691debeb206253274ef6caad.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

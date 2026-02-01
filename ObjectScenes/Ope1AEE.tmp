@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://bx2gngqohklh7"]
+
+[ext_resource type="Script" path="res://environment/CameraCutsceneFollow3d.gd" id="1_dmvb0"]
+
+[sub_resource type="Curve3D" id="Curve3D_vemjd"]
+_data = {
+"points": PackedVector3Array(-3.01511, -0.148219, 0.271774, 3.01511, 0.148219, -0.271774, -9.30909, 2.89455, -6.09684, -7.33161, -1.39323, 2.28798, 7.33161, 1.39323, -2.28798, 50.9029, 0.0269045, -15.8768),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[node name="CameraCutscene" type="Path3D"]
+process_mode = 3
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.8068, 1.80508, 5.69586)
+curve = SubResource("Curve3D_vemjd")
+script = ExtResource("1_dmvb0")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="."]
+transform = Transform3D(0.0897726, -0.048704, -0.994765, 0, 0.998798, -0.0489014, 0.995955, 0.00439004, 0.0896653, -9.30909, 2.89455, -6.09684)
+tilt_enabled = false
+
+[node name="Camera3D" type="Camera3D" parent="PathFollow3D"]

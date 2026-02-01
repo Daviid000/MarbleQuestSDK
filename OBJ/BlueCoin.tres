@@ -1,0 +1,11 @@
+[gd_resource type="GradientTexture2D" load_steps=2 format=3 uid="uid://47o8qx6ixr6h"]
+
+[sub_resource type="Gradient" id="Gradient_ucplc"]
+offsets = PackedFloat32Array(0.221374, 0.637405, 1)
+colors = PackedColorArray(0.0846729, 0.482041, 0.560227, 1, 0, 0.984314, 0.952941, 1, 0.89, 1, 0.996333, 1)
+
+[resource]
+resource_name = "_albedo"
+gradient = SubResource("Gradient_ucplc")
+fill_from = Vector2(0.811966, 0.559829)
+fill_to = Vector2(0.799145, 0)

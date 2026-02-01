@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cmdcef4cop8ed"
+path="res://.godot/imported/MarbleQuestLogo Level-Marbl.obj-19f21b629526f0a4b1775c0066e35a4e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/MarbleQuestLogo Level-Marbl.obj-19f21b629526f0a4b1775c0066e35a4e.mesh"]
+
+source_file="res://OBJ/MarbleQuestLogo Level-Marbl.obj"
+dest_files=["res://.godot/imported/MarbleQuestLogo Level-Marbl.obj-19f21b629526f0a4b1775c0066e35a4e.mesh", "res://.godot/imported/MarbleQuestLogo Level-Marbl.obj-19f21b629526f0a4b1775c0066e35a4e.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

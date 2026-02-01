@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3 uid="uid://bpulcpbds3y2w"]
+
+[sub_resource type="Curve3D" id="Curve3D_2w2yb"]
+_data = {
+"points": PackedVector3Array(0, 19.9491, 0.0563718, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20, 0, 0, 0, 0, 0, 0, 0, 0, 40, 0, 0, 0, 0, 0, 0, 0, 0, 60, 0, 0, 0, 0, 0, 10, 0, 0, 61, -10, 0, 0, 0, 0, 0, 19, 0, 80, 0, 0, 0, 0, 0, 0, 20, 0, 80, 0, 0, 0, 0, 0, 0, 40, 0, 80, 0, 0, 0, 10, 0, 0, 41, 0, 80, 0, 0, -10, 0, 0, 0, 60, 0, 99, 0, 0, 0, 0, 0, 0, 60, 0, 100, 0, 0, 0, 0, 0, 0, 60, 0, 101, 0, -5, -3, 0, 0, 0, 60, 10, 120),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 13
+
+[node name="Node3D2" type="Node3D"]
+
+[node name="Floor" type="Path3D" parent="."]
+curve = SubResource("Curve3D_2w2yb")
+
+[node name="CSGPolygon3D2" type="CSGPolygon3D" parent="Floor"]
+use_collision = true
+polygon = PackedVector2Array(-5, 0.375, 5, 0.375, 5, -0.375, -5, -0.375)
+mode = 2
+path_node = NodePath("..")
+path_interval_type = 0
+path_interval = 1.0
+path_simplify_angle = 0.0
+path_rotation = 2
+path_local = true
+path_continuous_u = false
+path_u_distance = 1.0
+path_joined = false
+smooth_faces = true
